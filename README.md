@@ -160,7 +160,7 @@ Este projeto permitiu exercitar, de ponta a ponta, o fluxo de uma auditoria de a
  
 ## Referências Técnicas
  
-- Documentação oficial do Medusa: http://foofus.net/goons/jmk/medusa/medusa.html
+- Documentação oficial do Medusa: https://www.kali.org/tools/medusa/
 - Repositório do DVWA (Damn Vulnerable Web Application): https://github.com/digininja/DVWA
 - Metasploitable 2 (Rapid7): https://docs.rapid7.com/metasploit/metasploitable-2/
 - Nmap Reference Guide: https://nmap.org/book/man.html
